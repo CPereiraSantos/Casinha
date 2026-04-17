@@ -1,4 +1,4 @@
-const API_URL = 'https://script.google.com/macros/s/AKfycbx9U8r2yNEn5qtIZZ4_V6BzHpmISbgZSmjJCwe8k1URqqrqtxWy2LX9SlZtb797YCfc/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbxfYn3_btzOabatuW5q1HalA--MyxHeit10hrTzij_XIRjL78MzmbxYdHS7FWcsLl4M/exec';
 
 async function carregar(){
  const r = await fetch(API_URL);

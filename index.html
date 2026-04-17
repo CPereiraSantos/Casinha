@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dindin Casinha</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<h1>Dindin Casinha</h1>
+<div class="cards">
+<div class="card"><span>Total do mês</span><strong id="total">R$ 0,00</strong></div>
+</div>
+<form id="form">
+<input type="date" id="data" required>
+<input type="text" id="responsavel" placeholder="Responsável" required>
+<input type="text" id="descricao" placeholder="Descrição" required>
+<input type="text" id="categoria" placeholder="Categoria" required>
+<input type="number" step="0.01" id="valor" placeholder="Valor" required>
+<button>Salvar</button>
+</form>
+<table>
+<thead><tr><th>Data</th><th>Resp.</th><th>Descrição</th><th>Cat.</th><th>Valor</th></tr></thead>
+<tbody id="lista"></tbody>
+</table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
